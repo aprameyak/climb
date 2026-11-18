@@ -70,7 +70,7 @@ const Home: NextPage = () => {
           </div>
           <h1 className="text-4xl sm:text-6xl font-black text-white mb-4 tracking-tight">
             AI-Powered{' '}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-accent-400 to-orange-300">
+            <span className="text-accent-400">
               Bouldering Beta
             </span>
           </h1>
